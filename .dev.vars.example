@@ -1,0 +1,6 @@
+# 复制成 .dev.vars 再填真值；.dev.vars 不要提交
+ZHIPU_API_KEY=填你的模型密钥
+
+# 下面都可省略，省略即用代码里的默认值
+# AI_MODEL=glm-4-flash
+# AI_ENDPOINT=https://open.bigmodel.cn/api/paas/v4/chat/completions

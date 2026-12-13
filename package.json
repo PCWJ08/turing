@@ -1,0 +1,13 @@
+{
+  "name": "turing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "图灵聊天室：一间屋子，四位病人，随时插话",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
